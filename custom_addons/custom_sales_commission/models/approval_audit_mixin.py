@@ -1,6 +1,5 @@
 from odoo import fields, models
 
-
 class ApprovalAuditMixin(models.AbstractModel):
     _name = "approval.audit.mixin"
     _description = "Approval Audit Mixin"
